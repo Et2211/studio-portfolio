@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./",
+    "module": "ESNext",
+    "target": "ESNext",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "allowJs": false,
+    "declaration": false,
+    "emitDeclarationOnly": false,
+    "skipLibCheck": true,
+    "strict": false
+  },
+  "include": ["schemaTypes/**/*.ts"]
+}
