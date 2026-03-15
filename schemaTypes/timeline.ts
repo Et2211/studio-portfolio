@@ -6,6 +6,12 @@ export const timeline = defineType({
   type: 'object',
   fields: [
     defineField({
+      name: 'heading',
+      title: 'Heading',
+      type: 'string',
+      description: 'For identifying this timeline in the CMS.'
+    }),
+    defineField({
       name: 'items',
       title: 'Items',
       type: 'array',

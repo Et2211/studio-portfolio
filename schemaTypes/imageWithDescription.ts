@@ -6,6 +6,12 @@ export const imageWithDescription = defineType({
   type: 'object',
   fields: [
     defineField({
+      name: 'heading',
+      title: 'Heading',
+      type: 'string',
+      description: 'For identifying this image block in the CMS.'
+    }),
+    defineField({
       name: 'image',
       title: 'Image',
       type: 'image',
