@@ -1,8 +1,9 @@
 
 
-import {navigation, page} from './navigation-page'
-import {navGroup, navItem} from './navigation'
-import {timeline, timelineItem} from './timeline'
+import {navigation, page} from './navigation-page.js'
+import {navGroup, navItem} from './navigation.js'
+import {timeline, timelineItem} from './timeline.js'
+import {imageWithDescription} from './imageWithDescription.js'
 
 export const schemaTypes = [
   navigation,
@@ -10,7 +11,8 @@ export const schemaTypes = [
   navGroup,
   navItem,
   timeline,
-  timelineItem
+  timelineItem,
+  imageWithDescription
 ];
 
 export default schemaTypes;

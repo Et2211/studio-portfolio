@@ -6,12 +6,14 @@
     "skipLibCheck": true,
     "strict": true,
     "forceConsistentCasingInFileNames": true,
-    "module": "Preserve",
+    "module": "CommonJS",
     "moduleDetection": "force",
     "isolatedModules": true,
     "jsx": "preserve",
-    "incremental": true
+    "incremental": true,
+    "rootDir": "schemaTypes",
+    "outDir": "dist/schemaTypes"
   },
-  "include": ["**/*.ts", "**/*.tsx"],
+  "include": ["schemaTypes/**/*.ts"],
   "exclude": ["node_modules"]
 }

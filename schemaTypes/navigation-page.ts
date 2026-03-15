@@ -34,7 +34,10 @@ export const page = defineType({
       name: 'pageComponents',
       title: 'Page Components',
       type: 'array',
-      of: [{type: 'timeline'}]
+      of: [
+        {type: 'timeline'},
+        {type: 'imageWithDescription'}
+      ]
     })
   ]
 })
