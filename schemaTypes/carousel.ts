@@ -23,14 +23,6 @@ export const carousel = defineType({
       validation: Rule => Rule.required().min(1)
     }),
     defineField({
-      name: 'slidesToShow',
-      title: 'Slides to Show',
-      type: 'number',
-      description: 'Number of slides visible at once',
-      initialValue: 1,
-      validation: Rule => Rule.required().min(1).max(5)
-    }),
-    defineField({
       name: 'showDots',
       title: 'Show Navigation Dots',
       type: 'boolean',
