@@ -23,6 +23,21 @@ export const imageWithDescription = defineType({
       type: 'array',
       of: [{type: 'block'}],
       description: 'A short description below the image.'
+    }),
+    defineField({
+      name: 'textPosition',
+      title: 'Text Position',
+      type: 'string',
+      options: {
+        list: [
+          {title: 'Above Image', value: 'above'},
+          {title: 'Below Image', value: 'below'},
+          {title: 'Before Image (Left)', value: 'before'},
+          {title: 'After Image (Right)', value: 'after'}
+        ]
+      },
+      initialValue: 'below',
+      description: 'Position of the text relative to the image.'
     })
   ]
 })
