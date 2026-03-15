@@ -45,6 +45,7 @@ export const navItem = defineType({
     })
   ],
   validation: (Rule) => Rule.custom((fields) => {
+    if (!fields) return true;
     const hasPage = !!fields.page;
     const hasExternal = !!fields.externalUrl;
     if (hasPage && hasExternal) {
