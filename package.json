@@ -12,8 +12,8 @@
     "deploy-graphql": "sanity graphql deploy",
     "lint": "eslint . --ext .ts,.tsx,.js,.jsx",
     "typecheck": "tsc --noEmit",
-    "build:schemas": "tsc --outDir dist --declaration false --emitDeclarationOnly false",
-    "clean:schemas": "npx rimraf dist",
+    "build:schemas": "tsc",
+    "clean:schemas": "npx rimraf dist tsconfig.tsbuildinfo",
     "rebuild:schemas": "npm run clean:schemas && npm run build:schemas"
   },
   "keywords": [

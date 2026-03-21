@@ -8,6 +8,7 @@ import {timeline, timelineItem} from './timeline.js'
 import {imageWithDescription} from './imageWithDescription.js'
 import {dynamicComponent} from './dynamicComponent.js'
 import {carousel} from './carousel.js'
+import {systemArchitecture, archNodeType, archEdgeType} from './systemArchitecture.js'
 
 
 export const schemaTypes = [
@@ -19,7 +20,10 @@ export const schemaTypes = [
   timelineItem,
   imageWithDescription,
   dynamicComponent,
-  carousel
+  carousel,
+  systemArchitecture,
+  archNodeType,
+  archEdgeType,
 ];
 
 export default schemaTypes;

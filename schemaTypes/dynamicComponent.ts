@@ -18,7 +18,8 @@ export const dynamicComponent = defineType({
       of: [
         {type: 'timeline'},
         {type: 'imageWithDescription'},
-        {type: 'carousel'}
+        {type: 'carousel'},
+        {type: 'systemArchitecture'},
       ],
       validation: Rule => Rule.required().max(1)
     }
