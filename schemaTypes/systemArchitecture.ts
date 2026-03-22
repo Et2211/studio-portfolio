@@ -113,6 +113,12 @@ export const systemArchitecture = defineType({
       description: 'For identifying this component in the CMS.'
     }),
     defineField({
+      name: 'primaryFlowLabel',
+      title: 'Primary Flow Legend Label',
+      type: 'string',
+      description: 'Label shown in the legend for the primary (blue animated) edge. E.g. "CMS data flow" or "Primary flow (B2B onboarding)".'
+    }),
+    defineField({
       name: 'nodes',
       title: 'Nodes',
       type: 'array',

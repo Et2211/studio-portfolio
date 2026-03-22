@@ -27,6 +27,8 @@ export const dynamicComponent = defineType({
         {type: 'aboutSection'},
         {type: 'testimonialsSection'},
         {type: 'contactSection'},
+        {type: 'techStack'},
+        {type: 'featureAccordion'},
       ],
       validation: Rule => Rule.required().max(1)
     }

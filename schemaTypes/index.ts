@@ -16,6 +16,8 @@ import {statsBanner, statItem} from './statsBanner.js'
 import {aboutSection, aboutLink} from './aboutSection.js'
 import {testimonialsSection, testimonialItem} from './testimonialsSection.js'
 import {contactSection} from './contactSection.js'
+import {techStack, techStackGroup} from './techStack.js'
+import {featureAccordion, featureItem} from './featureAccordion.js'
 
 
 export const schemaTypes = [
@@ -43,6 +45,10 @@ export const schemaTypes = [
   testimonialsSection,
   testimonialItem,
   contactSection,
+  techStack,
+  techStackGroup,
+  featureAccordion,
+  featureItem,
 ];
 
 export default schemaTypes;
