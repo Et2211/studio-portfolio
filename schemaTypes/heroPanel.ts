@@ -6,12 +6,6 @@ export const heroPanel = defineType({
   type: 'object',
   fields: [
     defineField({
-      name: 'name',
-      title: 'Name',
-      type: 'string',
-      description: 'Your full name displayed as the hero heading.',
-    }),
-    defineField({
       name: 'role',
       title: 'Role / Title',
       type: 'string',
