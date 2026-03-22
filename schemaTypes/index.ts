@@ -9,6 +9,13 @@ import {imageWithDescription} from './imageWithDescription.js'
 import {dynamicComponent} from './dynamicComponent.js'
 import {carousel} from './carousel.js'
 import {systemArchitecture, archNodeType, archEdgeType} from './systemArchitecture.js'
+import {heroPanel} from './heroPanel.js'
+import {skillsBar, skillItem} from './skillsBar.js'
+import {featuredProjects, featuredProject} from './featuredProjects.js'
+import {statsBanner, statItem} from './statsBanner.js'
+import {aboutSection, aboutLink} from './aboutSection.js'
+import {testimonialsSection, testimonialItem} from './testimonialsSection.js'
+import {contactSection} from './contactSection.js'
 
 
 export const schemaTypes = [
@@ -24,6 +31,18 @@ export const schemaTypes = [
   systemArchitecture,
   archNodeType,
   archEdgeType,
+  heroPanel,
+  skillsBar,
+  skillItem,
+  featuredProjects,
+  featuredProject,
+  statsBanner,
+  statItem,
+  aboutSection,
+  aboutLink,
+  testimonialsSection,
+  testimonialItem,
+  contactSection,
 ];
 
 export default schemaTypes;

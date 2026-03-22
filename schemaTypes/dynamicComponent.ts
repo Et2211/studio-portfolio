@@ -20,6 +20,13 @@ export const dynamicComponent = defineType({
         {type: 'imageWithDescription'},
         {type: 'carousel'},
         {type: 'systemArchitecture'},
+        {type: 'heroPanel'},
+        {type: 'skillsBar'},
+        {type: 'featuredProjects'},
+        {type: 'statsBanner'},
+        {type: 'aboutSection'},
+        {type: 'testimonialsSection'},
+        {type: 'contactSection'},
       ],
       validation: Rule => Rule.required().max(1)
     }
