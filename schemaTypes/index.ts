@@ -1,8 +1,5 @@
-
-
 import {navigation, page} from './navigation-page.js'
 import {navGroup, navItem} from './navigation.js'
-
 
 import {timeline, timelineItem} from './timeline.js'
 import {imageWithDescription} from './imageWithDescription.js'
@@ -20,7 +17,6 @@ import {techStack, techStackGroup} from './techStack.js'
 import {featureAccordion, featureItem} from './featureAccordion.js'
 import {footer} from './footer.js'
 import {gridLayout} from './gridLayout.js'
-
 
 export const schemaTypes = [
   navigation,
@@ -53,6 +49,6 @@ export const schemaTypes = [
   featureItem,
   footer,
   gridLayout,
-];
+]
 
-export default schemaTypes;
+export default schemaTypes

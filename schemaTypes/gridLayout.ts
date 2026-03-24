@@ -10,7 +10,7 @@ export const gridLayout = defineType({
       title: 'Columns',
       type: 'number',
       description: 'Number of columns in the grid.',
-      validation: Rule => Rule.required().min(1).max(6).integer(),
+      validation: (Rule) => Rule.required().min(1).max(6).integer(),
       initialValue: 2,
     }),
     defineField({

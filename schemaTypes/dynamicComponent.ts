@@ -9,7 +9,7 @@ export const dynamicComponent = defineType({
       name: 'heading',
       title: 'Heading',
       type: 'string',
-      description: 'For identifying this dynamic component in the CMS.'
+      description: 'For identifying this dynamic component in the CMS.',
     }),
     {
       name: 'component',
@@ -31,7 +31,7 @@ export const dynamicComponent = defineType({
         {type: 'featureAccordion'},
         {type: 'gridLayout'},
       ],
-      validation: Rule => Rule.required().max(1)
-    }
-  ]
+      validation: (Rule) => Rule.required().max(1),
+    },
+  ],
 })
