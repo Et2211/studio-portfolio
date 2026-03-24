@@ -25,6 +25,20 @@ export const heroPanel = defineType({
       options: {hotspot: true},
     }),
     defineField({
+      name: 'imagePosition',
+      title: 'Image Position',
+      type: 'string',
+      description: 'Which side the photo appears on (desktop layout).',
+      options: {
+        list: [
+          {title: 'Left', value: 'left'},
+          {title: 'Right', value: 'right'},
+        ],
+        layout: 'radio',
+      },
+      initialValue: 'left',
+    }),
+    defineField({
       name: 'ctaLabel',
       title: 'CTA Button Label',
       type: 'string',
