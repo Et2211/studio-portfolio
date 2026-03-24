@@ -24,6 +24,13 @@ const featureItem = defineType({
       rows: 4,
       description: 'Expanded detail shown when the item is clicked open.'
     }),
+    defineField({
+      name: 'image',
+      title: 'Image',
+      type: 'image',
+      options: {hotspot: true},
+      description: 'Optional image displayed below the detail text.'
+    }),
   ]
 })
 
