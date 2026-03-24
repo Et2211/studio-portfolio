@@ -29,6 +29,7 @@ export const dynamicComponent = defineType({
         {type: 'contactSection'},
         {type: 'techStack'},
         {type: 'featureAccordion'},
+        {type: 'gridLayout'},
       ],
       validation: Rule => Rule.required().max(1)
     }

@@ -19,6 +19,7 @@ import {contactSection} from './contactSection.js'
 import {techStack, techStackGroup} from './techStack.js'
 import {featureAccordion, featureItem} from './featureAccordion.js'
 import {footer} from './footer.js'
+import {gridLayout} from './gridLayout.js'
 
 
 export const schemaTypes = [
@@ -51,6 +52,7 @@ export const schemaTypes = [
   featureAccordion,
   featureItem,
   footer,
+  gridLayout,
 ];
 
 export default schemaTypes;
