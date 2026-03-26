@@ -24,6 +24,13 @@ export const skillGlobeItem = defineType({
       type: 'url',
       description: 'Link to open when this skill is clicked.',
     }),
+    defineField({
+      name: 'description',
+      title: 'Description',
+      type: 'text',
+      rows: 3,
+      description: 'Short description shown in the detail panel when this skill is clicked.',
+    }),
   ],
   preview: {
     select: {title: 'name', subtitle: 'icon'},
