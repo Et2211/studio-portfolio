@@ -16,7 +16,7 @@ export const skillGlobeItem = defineType({
       title: 'Icon Key',
       type: 'string',
       description:
-        'react-icons key, e.g. "SiReact", "SiTypescript", "SiNodedotjs". See https://react-icons.github.io/react-icons/icons/si/',
+        'simple-icons key, e.g. "react", "typescript", "nodedotjs". See https://simpleicons.org/',
     }),
     defineField({
       name: 'url',
