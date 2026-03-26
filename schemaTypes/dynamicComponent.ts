@@ -30,6 +30,7 @@ export const dynamicComponent = defineType({
         {type: 'techStack'},
         {type: 'featureAccordion'},
         {type: 'gridLayout'},
+        {type: 'skillsGlobe'},
       ],
       validation: (Rule) => Rule.required().max(1),
     },

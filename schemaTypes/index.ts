@@ -8,6 +8,7 @@ import {carousel} from './carousel.js'
 import {systemArchitecture, archNodeType, archEdgeType} from './systemArchitecture.js'
 import {heroPanel} from './heroPanel.js'
 import {skillsBar, skillItem} from './skillsBar.js'
+import {skillsGlobe, skillGlobeItem} from './skillsGlobe.js'
 import {featuredProjects, featuredProject} from './featuredProjects.js'
 import {statsBanner, statItem} from './statsBanner.js'
 import {aboutSection, aboutLink} from './aboutSection.js'
@@ -34,6 +35,8 @@ export const schemaTypes = [
   heroPanel,
   skillsBar,
   skillItem,
+  skillsGlobe,
+  skillGlobeItem,
   featuredProjects,
   featuredProject,
   statsBanner,
