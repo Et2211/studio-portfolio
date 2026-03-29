@@ -31,6 +31,7 @@ export const dynamicComponent = defineType({
         {type: 'featureAccordion'},
         {type: 'gridLayout'},
         {type: 'skillsGlobe'},
+        {type: 'ctaButton'},
       ],
       validation: (Rule) => Rule.required().max(1),
     },

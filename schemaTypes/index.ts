@@ -18,6 +18,7 @@ import {techStack, techStackGroup} from './techStack.js'
 import {featureAccordion, featureItem} from './featureAccordion.js'
 import {footer} from './footer.js'
 import {gridLayout} from './gridLayout.js'
+import {ctaButton} from './ctaButton.js'
 
 export const schemaTypes = [
   navigation,
@@ -52,6 +53,7 @@ export const schemaTypes = [
   featureItem,
   footer,
   gridLayout,
+  ctaButton,
 ]
 
 export default schemaTypes
