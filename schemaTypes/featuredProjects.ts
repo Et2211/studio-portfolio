@@ -39,6 +39,12 @@ export const featuredProject = defineType({
       title: 'GitHub URL',
       type: 'string',
     }),
+    defineField({
+      name: 'moreInfoUrl',
+      title: 'More Info URL',
+      type: 'string',
+      description: 'Link to a detailed project page (e.g. /projects/portfolio)',
+    }),
   ],
 })
 
