@@ -10,6 +10,8 @@ import {heroPanel} from './heroPanel.js'
 import {skillsBar, skillItem} from './skillsBar.js'
 import {skillsGlobe, skillGlobeItem} from './skillsGlobe.js'
 import {featuredProjects, featuredProject} from './featuredProjects.js'
+import {projectSpotlight} from './projectSpotlight.js'
+import {projectBento} from './projectBento.js'
 import {statsBanner, statItem} from './statsBanner.js'
 import {aboutSection, aboutLink} from './aboutSection.js'
 import {testimonialsSection, testimonialItem} from './testimonialsSection.js'
@@ -40,6 +42,8 @@ export const schemaTypes = [
   skillGlobeItem,
   featuredProjects,
   featuredProject,
+  projectSpotlight,
+  projectBento,
   statsBanner,
   statItem,
   aboutSection,
