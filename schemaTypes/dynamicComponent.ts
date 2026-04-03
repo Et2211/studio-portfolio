@@ -34,6 +34,7 @@ export const dynamicComponent = defineType({
         {type: 'ctaButton'},
         {type: 'projectSpotlight'},
         {type: 'projectBento'},
+        {type: 'cvDownload'},
       ],
       validation: (Rule) => Rule.required().max(1),
     },

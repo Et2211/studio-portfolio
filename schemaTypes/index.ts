@@ -21,6 +21,7 @@ import {featureAccordion, featureItem} from './featureAccordion.js'
 import {footer} from './footer.js'
 import {gridLayout} from './gridLayout.js'
 import {ctaButton} from './ctaButton.js'
+import {cvDownload} from './cvDownload.js'
 
 export const schemaTypes = [
   navigation,
@@ -58,6 +59,7 @@ export const schemaTypes = [
   footer,
   gridLayout,
   ctaButton,
+  cvDownload,
 ]
 
 export default schemaTypes
