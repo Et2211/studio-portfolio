@@ -20,6 +20,20 @@ export const projectShowcase = defineType({
       validation: (Rule) => Rule.min(3).max(60),
     }),
     defineField({
+      name: 'stackDirection',
+      title: 'Where the other projects sit',
+      type: 'string',
+      description: 'The projects not in the spotlight sit behind it like a deck of cards.',
+      options: {
+        list: [
+          {title: 'Off to the side (default)', value: 'side'},
+          {title: 'Above', value: 'top'},
+        ],
+        layout: 'radio',
+      },
+      initialValue: 'side',
+    }),
+    defineField({
       name: 'projects',
       title: 'Projects',
       type: 'array',
