@@ -40,6 +40,20 @@ export const featuredProject = defineType({
       type: 'string',
     }),
     defineField({
+      name: 'visual',
+      title: 'Featured Visual',
+      type: 'string',
+      description: 'Only used when this is the featured (first) project in a Project Bento.',
+      options: {
+        list: [
+          {title: 'Screenshot (default)', value: 'image'},
+          {title: 'Animated track map', value: 'trackMap'},
+        ],
+        layout: 'radio',
+      },
+      initialValue: 'image',
+    }),
+    defineField({
       name: 'moreInfoUrl',
       title: 'More Info URL',
       type: 'string',

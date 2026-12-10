@@ -22,6 +22,9 @@ import {footer} from './footer.js'
 import {gridLayout} from './gridLayout.js'
 import {ctaButton} from './ctaButton.js'
 import {cvDownload} from './cvDownload.js'
+import {strengthsSection, strengthItem} from './strengthsSection.js'
+import {experienceList, experienceItem, experienceHighlight} from './experienceList.js'
+import {skillGroups, skillGroup, textSection, numberedSteps, stepItem} from './textBlocks.js'
 
 export const schemaTypes = [
   navigation,
@@ -60,6 +63,16 @@ export const schemaTypes = [
   gridLayout,
   ctaButton,
   cvDownload,
+  strengthsSection,
+  strengthItem,
+  experienceList,
+  experienceItem,
+  experienceHighlight,
+  skillGroups,
+  skillGroup,
+  textSection,
+  numberedSteps,
+  stepItem,
 ]
 
 export default schemaTypes
