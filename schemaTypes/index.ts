@@ -23,6 +23,7 @@ import {gridLayout} from './gridLayout.js'
 import {ctaButton} from './ctaButton.js'
 import {cvDownload} from './cvDownload.js'
 import {projectShowcase} from './projectShowcase.js'
+import {photoCards, photoCardItem} from './photoCards.js'
 import {strengthsSection, strengthItem} from './strengthsSection.js'
 import {experienceList, experienceItem, experienceHighlight} from './experienceList.js'
 import {skillGroups, skillGroup, textSection, numberedSteps, stepItem} from './textBlocks.js'
@@ -65,6 +66,8 @@ export const schemaTypes = [
   ctaButton,
   cvDownload,
   projectShowcase,
+  photoCards,
+  photoCardItem,
   strengthsSection,
   strengthItem,
   experienceList,

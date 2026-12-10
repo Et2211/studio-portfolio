@@ -36,6 +36,7 @@ export const dynamicComponent = defineType({
         {type: 'projectBento'},
         {type: 'cvDownload'},
         {type: 'projectShowcase'},
+        {type: 'photoCards'},
         {type: 'strengthsSection'},
         {type: 'experienceList'},
         {type: 'skillGroups'},
