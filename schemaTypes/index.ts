@@ -27,6 +27,7 @@ import {photoCards, photoCardItem} from './photoCards.js'
 import {strengthsSection, strengthItem} from './strengthsSection.js'
 import {experienceList, experienceItem, experienceHighlight} from './experienceList.js'
 import {skillGroups, skillGroup, textSection, numberedSteps, stepItem} from './textBlocks.js'
+import {siteSettings} from './siteSettings.js'
 
 export const schemaTypes = [
   navigation,
@@ -78,6 +79,7 @@ export const schemaTypes = [
   textSection,
   numberedSteps,
   stepItem,
+  siteSettings,
 ]
 
 export default schemaTypes
